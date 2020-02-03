@@ -7,4 +7,5 @@ Repozytorim zawiera dwa pliki wykonywalne:
                   Uruchomienie powoduje załadowanie zestawów danych z folderu Data 
                   (NegativeDataSet.txt oraz PositiveDataSet.txt). Następnie na ich podstawie tworzony jest słownik oraz 
                   model.
-                  
+*                   model_{dokładność}_accuracy.model
+*                   vocabulary_{dokładność}_accuracy.txt
